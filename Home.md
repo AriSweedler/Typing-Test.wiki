@@ -9,4 +9,4 @@ Here is a change that I'll clone and then observe
 ***
 
 Here's another change.
-
+Enter the directory and simply say `git pull` to update.
